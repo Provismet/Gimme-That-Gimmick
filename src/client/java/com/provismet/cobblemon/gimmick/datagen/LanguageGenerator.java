@@ -4,6 +4,7 @@ import com.provismet.cobblemon.gimmick.item.NumericalTooltipItem;
 import com.provismet.cobblemon.gimmick.registry.GTGBlocks;
 import com.provismet.cobblemon.gimmick.registry.GTGEnchantments;
 import com.provismet.cobblemon.gimmick.registry.GTGItems;
+import com.provismet.cobblemon.gimmick.registry.GTGMegaStonesZA;
 import com.provismet.cobblemon.gimmick.util.tag.GTGItemTags;
 import com.provismet.lilylib.datagen.provider.LilyLanguageProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -39,6 +40,7 @@ public class LanguageGenerator extends LilyLanguageProvider {
         translationBuilder.add(GTGItemTags.MEGA_STONES, "Mega Stones");
         translationBuilder.add(GTGItemTags.MEGA_STONES_X, "Mega Stones (X)");
         translationBuilder.add(GTGItemTags.MEGA_STONES_Y, "Mega Stones (Y)");
+        translationBuilder.add(GTGItemTags.MEGA_STONES_Z, "Mega Stones (Z)");
         translationBuilder.add(GTGItemTags.Z_CRYSTALS, "Z-Crystals");
         translationBuilder.add(GTGItemTags.Z_CRYSTAL_TYPE, "Elemental Z-Crystals");
         translationBuilder.add(GTGItemTags.Z_CRYSTAL_SPECIES, "Exclusive Z-Crystals");
@@ -58,7 +60,11 @@ public class LanguageGenerator extends LilyLanguageProvider {
         translationBuilder.add("message.overlay.gimmethatgimmick.yes", "Yes");
         translationBuilder.add("message.overlay.gimmethatgimmick.no", "No");
 
-        translationBuilder.add("gimmethatgimmick.itemGroup.name", "Gimme That Gimmick");
+        translationBuilder.add("gimmethatgimmick.itemGroup.mega", "Gimme That Gimmick: Mega");
+        translationBuilder.add("gimmethatgimmick.itemGroup.z_crystals", "Gimme That Gimmick: Z Moves");
+        translationBuilder.add("gimmethatgimmick.itemGroup.dynamax", "Gimme That Gimmick: Dynamax");
+        translationBuilder.add("gimmethatgimmick.itemGroup.tera", "Gimme That Gimmick: Tera");
+        translationBuilder.add("gimmethatgimmick.itemGroup.form", "Gimme That Gimmick: Forms");
         translationBuilder.add("command.gimme-that-gimmick.reload.success", "Reloaded Gimme That Gimmick config.");
     }
 
@@ -136,6 +142,52 @@ public class LanguageGenerator extends LilyLanguageProvider {
         addItemWithTooltip(translationBuilder, GTGItems.SWAMPERTITE, "Swampertite", megaTooltip.apply("Swampert"));
         addItemWithTooltip(translationBuilder, GTGItems.TYRANITARITE, "Tyranitarite", megaTooltip.apply("Tyranitar"));
         addItemWithTooltip(translationBuilder, GTGItems.VENUSAURITE, "Venusaurite", megaTooltip.apply("Venusaur"));
+
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.ABSOLITE_Z, "Absolite Z", megaTooltip.apply("Absol"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.BARBARACITE, "Barbaracite", megaTooltip.apply("Barbaracle"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.BAXCALIBRITE, "Baxcalibrite", megaTooltip.apply("Baxcalibur"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.CHANDELURITE, "Chandelurite", megaTooltip.apply("Chandelure"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.CHESNAUGHTITE, "Chesnaughtite", megaTooltip.apply("Chesnaught"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.CHIMECHITE, "Chimechite", megaTooltip.apply("Chimecho"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.CLEFABLITE, "Clefablite", megaTooltip.apply("Clefable"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.CRABOMINITE, "Crabominite", megaTooltip.apply("Crabominable"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.DARKRANITE, "Darkranite", megaTooltip.apply("Darkrai"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.DELPHOXITE, "Delphoxite", megaTooltip.apply("Delphox"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.DRAGALGITE, "Dragalgite", megaTooltip.apply("Dragalge"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.DRAGONINITE, "Dragoninite", megaTooltip.apply("Dragonite"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.DRAMPANITE, "Drampanite", megaTooltip.apply("Drampa"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.EELEKTROSSITE, "Eelektrossite", megaTooltip.apply("Eelektross"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.EMBOARITE, "Emboarite", megaTooltip.apply("Emboar"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.EXCADRITE, "Excadrite", megaTooltip.apply("Excadrill"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.FALINKSITE, "Falinksite", megaTooltip.apply("Falinks"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.FERALIGITE, "Feraligite", megaTooltip.apply("Feraligatr"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.FLOETTITE, "Floettite", megaTooltip.apply("Eternal Floette"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.FROSLASSITE, "Frosslassite", megaTooltip.apply("Frosslass"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.GARCHOMPITE_Z, "Garchompite Z", megaTooltip.apply("Garchomp"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.GLIMMORANITE, "Glimmoranite", megaTooltip.apply("Glimmora"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.GOLISOPITE, "Golisopite", megaTooltip.apply("Golisopod"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.GOLURKITE, "Golurkite", megaTooltip.apply("Golurk"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.GRENINJITE, "Greninjite", megaTooltip.apply("Greninja"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.HAWLUCHANITE, "Hawluchanite", megaTooltip.apply("Hawlucha"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.HEATRANITE, "Heatranite", megaTooltip.apply("Heatran"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.LUCARIONITE_Z, "Lucarionite Z", megaTooltip.apply("Lucario"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.MAGEARNITE, "Magearnite", megaTooltip.apply("Magearna"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.MALAMARITE, "Malamarite", megaTooltip.apply("Malamar"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.MEGANIUMITE, "Meganiumite", megaTooltip.apply("Meganium"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.MEOWSTICITE, "Meowsticite", megaTooltip.apply("Meowstic"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.PYROARITE, "Pyroarite", megaTooltip.apply("Pyroar"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.RAICHUNITE_X, "Raichunite X", megaTooltip.apply("Raichu"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.RAICHUNITE_Y, "Raichunite Y", megaTooltip.apply("Raichu"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.SCOLIPITE, "Scolipite", megaTooltip.apply("Scolipede"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.SCOVILLAINITE, "Scovillainite", megaTooltip.apply("Scovillain"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.SCRAFTINITE, "Scraftinite", megaTooltip.apply("Scrafty"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.SKARMORITE, "Skarmorite", megaTooltip.apply("Skarmory"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.STARAPTITE, "Staraptite", megaTooltip.apply("Staraptor"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.STARMINITE, "Starminite", megaTooltip.apply("Starmie"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.TATSUGIRINITE, "Tatsugirinite", megaTooltip.apply("Tatsugiri"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.VICTREEBELITE, "Victreebelite", megaTooltip.apply("Victreebel"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.ZERAORITE, "Zeraorite", megaTooltip.apply("Zeraora"));
+        addItemWithTooltip(translationBuilder, GTGMegaStonesZA.ZYGARDITE, "Zygardite", megaTooltip.apply("Zygarde"));
     }
 
     private void zCrystals (TranslationBuilder translationBuilder) {

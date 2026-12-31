@@ -2,6 +2,7 @@ package com.provismet.cobblemon.gimmick.datagen;
 
 import com.cobblemon.mod.common.api.tags.CobblemonItemTags;
 import com.provismet.cobblemon.gimmick.registry.GTGItems;
+import com.provismet.cobblemon.gimmick.registry.GTGMegaStonesZA;
 import com.provismet.cobblemon.gimmick.util.tag.GTGItemTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
@@ -43,15 +44,23 @@ public class ItemTagGenerator extends FabricTagProvider.ItemTagProvider {
 
         this.getOrCreateTagBuilder(GTGItemTags.MEGA_STONES_X)
             .add(GTGItems.CHARIZARDITE_X)
-            .add(GTGItems.MEWTWONITE_X);
+            .add(GTGItems.MEWTWONITE_X)
+            .addOptional(reverseLookup(GTGMegaStonesZA.RAICHUNITE_X));
 
         this.getOrCreateTagBuilder(GTGItemTags.MEGA_STONES_Y)
             .add(GTGItems.CHARIZARDITE_Y)
-            .add(GTGItems.MEWTWONITE_Y);
+            .add(GTGItems.MEWTWONITE_Y)
+            .addOptional(reverseLookup(GTGMegaStonesZA.RAICHUNITE_Y));
+
+        this.getOrCreateTagBuilder(GTGItemTags.MEGA_STONES_Z)
+            .addOptional(reverseLookup(GTGMegaStonesZA.ABSOLITE_Z))
+            .addOptional(reverseLookup(GTGMegaStonesZA.GARCHOMPITE_Z))
+            .addOptional(reverseLookup(GTGMegaStonesZA.LUCARIONITE_Z));
 
         this.getOrCreateTagBuilder(GTGItemTags.MEGA_STONES)
             .addOptionalTag(GTGItemTags.MEGA_STONES_X)
             .addOptionalTag(GTGItemTags.MEGA_STONES_Y)
+            .addOptionalTag(GTGItemTags.MEGA_STONES_Z)
             .add(GTGItems.ABOMASITE)
             .add(GTGItems.ABSOLITE)
             .add(GTGItems.AERODACTYLITE)
@@ -94,7 +103,47 @@ public class ItemTagGenerator extends FabricTagProvider.ItemTagProvider {
             .add(GTGItems.STEELIXITE)
             .add(GTGItems.SWAMPERTITE)
             .add(GTGItems.TYRANITARITE)
-            .add(GTGItems.VENUSAURITE);
+            .add(GTGItems.VENUSAURITE)
+            .addOptional(reverseLookup(GTGMegaStonesZA.BARBARACITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.BAXCALIBRITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.CHANDELURITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.CHESNAUGHTITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.CHIMECHITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.CLEFABLITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.CRABOMINITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.DARKRANITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.DELPHOXITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.DRAGALGITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.DRAGONINITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.DRAMPANITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.EELEKTROSSITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.EMBOARITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.EXCADRITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.FALINKSITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.FERALIGITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.FLOETTITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.FROSLASSITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.GLIMMORANITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.GOLISOPITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.GOLURKITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.GRENINJITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.HAWLUCHANITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.HEATRANITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.MAGEARNITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.MALAMARITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.MEGANIUMITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.MEOWSTICITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.PYROARITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.SCOLIPITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.SCOVILLAINITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.SCRAFTINITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.SKARMORITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.STARAPTITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.STARMINITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.TATSUGIRINITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.VICTREEBELITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.ZERAORITE))
+            .addOptional(reverseLookup(GTGMegaStonesZA.ZYGARDITE));
 
         this.getOrCreateTagBuilder(GTGItemTags.Z_CRYSTALS)
             .addOptionalTag(GTGItemTags.Z_CRYSTAL_TYPE)

@@ -2,6 +2,7 @@ package com.provismet.cobblemon.gimmick.datagen;
 
 import com.provismet.cobblemon.gimmick.registry.GTGBlocks;
 import com.provismet.cobblemon.gimmick.registry.GTGItems;
+import com.provismet.cobblemon.gimmick.registry.GTGMegaStonesZA;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
 import net.minecraft.data.client.BlockStateModelGenerator;
@@ -88,6 +89,52 @@ public class ModelGenerator extends FabricModelProvider {
         register.accept(GTGItems.SWAMPERTITE);
         register.accept(GTGItems.TYRANITARITE);
         register.accept(GTGItems.VENUSAURITE);
+
+        register.accept(GTGMegaStonesZA.ABSOLITE_Z);
+        register.accept(GTGMegaStonesZA.BARBARACITE);
+        register.accept(GTGMegaStonesZA.BAXCALIBRITE);
+        register.accept(GTGMegaStonesZA.CHANDELURITE);
+        register.accept(GTGMegaStonesZA.CHESNAUGHTITE);
+        register.accept(GTGMegaStonesZA.CHIMECHITE);
+        register.accept(GTGMegaStonesZA.CLEFABLITE);
+        register.accept(GTGMegaStonesZA.CRABOMINITE);
+        register.accept(GTGMegaStonesZA.DARKRANITE);
+        register.accept(GTGMegaStonesZA.DELPHOXITE);
+        register.accept(GTGMegaStonesZA.DRAGALGITE);
+        register.accept(GTGMegaStonesZA.DRAGONINITE);
+        register.accept(GTGMegaStonesZA.DRAMPANITE);
+        register.accept(GTGMegaStonesZA.EELEKTROSSITE);
+        register.accept(GTGMegaStonesZA.EMBOARITE);
+        register.accept(GTGMegaStonesZA.EXCADRITE);
+        register.accept(GTGMegaStonesZA.FALINKSITE);
+        register.accept(GTGMegaStonesZA.FERALIGITE);
+        register.accept(GTGMegaStonesZA.FLOETTITE);
+        register.accept(GTGMegaStonesZA.FROSLASSITE);
+        register.accept(GTGMegaStonesZA.GARCHOMPITE_Z);
+        register.accept(GTGMegaStonesZA.GLIMMORANITE);
+        register.accept(GTGMegaStonesZA.GOLISOPITE);
+        register.accept(GTGMegaStonesZA.GOLURKITE);
+        register.accept(GTGMegaStonesZA.GRENINJITE);
+        register.accept(GTGMegaStonesZA.HAWLUCHANITE);
+        register.accept(GTGMegaStonesZA.HEATRANITE);
+        register.accept(GTGMegaStonesZA.LUCARIONITE_Z);
+        register.accept(GTGMegaStonesZA.MAGEARNITE);
+        register.accept(GTGMegaStonesZA.MALAMARITE);
+        register.accept(GTGMegaStonesZA.MEGANIUMITE);
+        register.accept(GTGMegaStonesZA.MEOWSTICITE);
+        register.accept(GTGMegaStonesZA.PYROARITE);
+        register.accept(GTGMegaStonesZA.RAICHUNITE_X);
+        register.accept(GTGMegaStonesZA.RAICHUNITE_Y);
+        register.accept(GTGMegaStonesZA.SCOLIPITE);
+        register.accept(GTGMegaStonesZA.SCOVILLAINITE);
+        register.accept(GTGMegaStonesZA.SCRAFTINITE);
+        register.accept(GTGMegaStonesZA.SKARMORITE);
+        register.accept(GTGMegaStonesZA.STARAPTITE);
+        register.accept(GTGMegaStonesZA.STARMINITE);
+        register.accept(GTGMegaStonesZA.TATSUGIRINITE);
+        register.accept(GTGMegaStonesZA.VICTREEBELITE);
+        register.accept(GTGMegaStonesZA.ZERAORITE);
+        register.accept(GTGMegaStonesZA.ZYGARDITE);
     }
 
     private void createZCrystals (Consumer<Item> register) {

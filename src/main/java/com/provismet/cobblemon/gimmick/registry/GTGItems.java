@@ -10,6 +10,8 @@ import com.cobblemon.mod.common.pokemon.helditem.CobblemonHeldItemManager;
 import com.cobblemon.mod.common.util.MiscUtilsKt;
 import com.mojang.datafixers.util.Pair;
 import com.provismet.cobblemon.gimmick.GimmeThatGimmickMain;
+import com.provismet.cobblemon.gimmick.api.data.PokemonFeatures;
+import com.provismet.cobblemon.gimmick.api.data.PokemonRequirements;
 import com.provismet.cobblemon.gimmick.api.data.component.MegaEvolution;
 import com.provismet.cobblemon.gimmick.item.PolymerBlockItemTextured;
 import com.provismet.cobblemon.gimmick.item.PolymerHeldItem;
@@ -240,18 +242,22 @@ public abstract class GTGItems {
     public static final DataDrivenFusionItem DATA_DRIVEN_FUSION = register("data_driven_fusion", DataDrivenFusionItem::new);
     public static final DataDrivenToggleItem DATA_DRIVEN_TOGGLE = register("data_driven_toggle", DataDrivenToggleItem::new);
 
-    private static MegaStoneItem registerMegaStone (String name, String species, String megaAspect) {
+    protected static MegaStoneItem registerMegaStone (String name, MegaEvolution megaEvolution) {
         return registerShowdownItem(
             name,
             (settings, vanillaBaseItem, modelData) -> new MegaStoneItem(
-                settings.component(GTGItemDataComponents.MEGA_EVOLUTION, MegaEvolution.create(species, "normal", megaAspect)),
+                settings.component(GTGItemDataComponents.MEGA_EVOLUTION, megaEvolution),
                 vanillaBaseItem,
                 modelData
             )
         );
     }
 
-    private static MegaStoneItem registerMegaStone (String name, String species) {
+    protected static MegaStoneItem registerMegaStone (String name, String species, String megaAspect) {
+        return registerMegaStone(name, MegaEvolution.create(species, "normal", megaAspect));
+    }
+
+    protected static MegaStoneItem registerMegaStone (String name, String species) {
         return registerMegaStone(name, species, "mega");
     }
 

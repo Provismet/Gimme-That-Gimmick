@@ -8,6 +8,10 @@
       "id": "#gimme-that-gimmick:mega_stones_y",
       "required": false
     },
+    {
+      "id": "#gimme-that-gimmick:mega_stones_z",
+      "required": false
+    },
     "gimme-that-gimmick:abomasite",
     "gimme-that-gimmick:absolite",
     "gimme-that-gimmick:aerodactylite",
@@ -50,6 +54,166 @@
     "gimme-that-gimmick:steelixite",
     "gimme-that-gimmick:swampertite",
     "gimme-that-gimmick:tyranitarite",
-    "gimme-that-gimmick:venusaurite"
+    "gimme-that-gimmick:venusaurite",
+    {
+      "id": "gimme-that-gimmick:barbaracite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:baxcalibrite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:chandelurite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:chesnaughtite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:chimechite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:clefablite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:crabominite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:darkranite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:delphoxite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:dragalgite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:dragoninite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:drampanite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:eelektrossite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:emboarite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:excadrite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:falinksite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:feraligite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:floettite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:froslassite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:glimmoranite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:golisopite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:golurkite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:greninjite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:hawluchanite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:heatranite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:magearnite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:malamarite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:meganiumite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:meowsticite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:pyroarite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:scolipite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:scovillainite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:scraftinite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:skarmorite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:staraptite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:starminite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:tatsugirinite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:victreebelite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:zeraorite",
+      "required": false
+    },
+    {
+      "id": "gimme-that-gimmick:zygardite",
+      "required": false
+    }
   ]
 }
